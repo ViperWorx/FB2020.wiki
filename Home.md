@@ -14,12 +14,11 @@ The best way I have found is to loosen off the motors so they are on the end of 
 
 ####Further Plans
 * Overwork parts in FreeCAD format - in progress.
-* 3 point levelling - _done_
 * Change the Schlotzz extruder for an E3D Titan
 * Change the Z to use 10 or 12mm smooth rods - less z wobble
 * Look at the possibility of changing the push fit bearings to clamped - stiffness
 * Look at extruder carriage design to make it easier to remove the hot end, move/enlarge hole to stop wire chafing - _done_ 
-* Change out electronics for 24v - MKS board? - better heating
+* Change out electronics for 24v - better heating - not urgent.
 * Assembly instructions
 * Swap out E3D Lite6 for E3D v6 - 22 grams lighter plus capable of better speeds - _done_
 
