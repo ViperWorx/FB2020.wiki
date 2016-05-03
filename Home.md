@@ -6,6 +6,8 @@ The Ethos of the Fusebox was to keep parts pricing low, which at the beginning o
 
 All files should be orientated correctly for printing. Any file marked Culain is an original file from Culain's design and no physical changes apart from mirroring and orientating correctly have been made.
 
+There are 2 versions, the Standard FB2020 and the FB2020 Plus. The Standard has a build volume of 200x200x170 and the Plus has a Build volume of 200x200x280(ish - this is still to be determined as parts are needed to confirm)
+
 ####NOTE: 
 All bolt, rod and hot end holes on the STLS for the Carriage and Carriers have a 0.4mm tolerance. If you need less or more, grab the SCAD files. There is a setting in there to change it.
 
