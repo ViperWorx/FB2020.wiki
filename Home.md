@@ -11,9 +11,6 @@ There are 2 versions, the Standard FB2020 and the FB2020 Plus. The Standard has 
 ####NOTE: 
 All bolt, rod and hot end holes on the STLS for the Carriage and Carriers have a 0.4mm tolerance. If you need less or more, grab the SCAD files. There is a setting in there to change it.
 
-#####Belt Tensioning
-The best way I have found is to loosen off the motors so they are on the end of the bolts in the Y direction. Pull the belts as taught as you can manually then tighten the motors back up to bring the belts to full tension. I'm working on a better tensioning system currently.
-
 ####Further Plans
 * Overwork parts in FreeCAD format - in progress.
 * Change the Schlotzz extruder for an E3D Titan
