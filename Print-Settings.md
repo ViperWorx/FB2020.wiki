@@ -1,8 +1,12 @@
+####Layer Height
+The recommended layer height is 280 Microns (0.28mm). All parts are tested at this height.
+**_Note_**: The Layer Fan _MUST_ be printed at 280 Microns else there will be issues in printing it.
+
 ####Infill
 All parts should be printed at 70-80% infill with the exception of the following:
-* Z Endstop - 15-20%
-* Spool Holder - 15-20%
-* RAMPS/MKS Mount - 15-20%
+* Z Endstop - 20%
+* Spool Holder - 20%
+* RAMPS/MKS Mount - 20%
 * Bowden Tube Clip - 100%
 * Printed T Nuts - 100%
 
