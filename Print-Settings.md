@@ -1,7 +1,7 @@
 ####Layer Height
 The recommended layer height is 280 Microns (0.28mm). All parts are tested at this height.
 
-**_Note_**: The Layer Fan _MUST_ be printed at 280 Microns else there will be issues in printing it.
+**_Note_**: The Layer Fan (1_FanductOvalE3dv6_FB2020.stl) _MUST_ be printed at 280 Microns else there will be issues in printing it.
 
 ####Infill
 All parts should be printed at 70-80% infill with the exception of the following:
