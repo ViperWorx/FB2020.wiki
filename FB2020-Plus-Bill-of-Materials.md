@@ -9,7 +9,8 @@
 
 ####Bearings
 
-* 4x LM8UU & 4x LM8LUU or 12x LM8UU
+* 4x LM8LUU or 8x LM8UU
+* 2x LM12LUU or 4x LM12UU
 * 8x 625ZZ (Idlers)
 * 1x 608ZZ (Extruder)
 
@@ -35,7 +36,8 @@
 * 1m x 4mm OD PTFE Tubing
 * 1x 6mm Pnumatic Coupler
 * 1x 250mm long 8mm Leadscrew and Nut
-* 6x 300mm Smooth Rod
+* 4x 300mm 8mm Smooth Rod
+* 2x 400mm 12mm Smooth Rod
 * 1x100mm M8 Rod & 4x M8 Nuts - Spool holder
 * ~150 x M4x8mm Bolts - (Flanged Button Head preferred - like [these](http://www.boltbase.co.uk/socket-screws/socket-flanged-button-head/m4-flanged-button.html))
 * 100 x Pre-Assembly T-Nut (like [these](http://uk.misumi-ec.com/vona2/detail/110302246940/?HissuCode=HNKK5-4))
