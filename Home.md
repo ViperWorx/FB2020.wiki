@@ -39,3 +39,5 @@ Compact Bowden Extruder, direct drive 1.75 by Schlotzz - http://www.thingiverse.
 Bowden tube wire clip - http://www.thingiverse.com/thing:661426
 
 Fan duct for active cooling, supportless, parametized OpenSCAD Fan duct for active cooling, supportless, parametized OpenSCAD by Spinorkit - http://www.thingiverse.com/thing:217253
+
+Case for the Full Graphic Smart LCD Controller by wersy - http://www.thingiverse.com/thing:87250
