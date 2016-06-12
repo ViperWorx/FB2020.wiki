@@ -19,5 +19,6 @@ Support has been avoided as much as possible, but it needs to be used for the fo
 * Rod Clamp Right Idler
 * Left Idler
 * Right Idler
+* FanductOvalE3dv6_FB2020 - From bed only - This can be printed without support, but better results with support.
 
 **NOTE:** The Left and Right Idlers are orientated to prevent delamination of the part. 
