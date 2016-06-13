@@ -11,7 +11,7 @@
 * 4x LM8LUU or 8x LM8UU
 * 2x LM12LUU or 4x LM12UU
 * 8x 625ZZ (Idlers)
-* 1x 608ZZ (Extruder)
+* 2x 608ZZ (Extruder. Spool Holder)
 
 ####Electronics
 * 4x Nema17 Stepper Motor (40 Ncm min)
