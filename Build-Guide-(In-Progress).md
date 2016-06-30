@@ -42,7 +42,14 @@ Now, take a 380mm extrusion and add the following parts: 2 Corner Brackets, 2 of
 Next, as with the front take the remaining 2 of the 345mm (FB2020 Standard) or 2 of the 445mm (FB2020 +) extrusions and slide the remaining 2 of 4 bottom corner brackets in and tighten. Connect this as at either end as shown in the above image.
 
 ### Join Front and Back
-On the front vertical extrusions, insert 2 Corner Brace Brackets on either side, then insert the 2 300mm Extrusions so they butt up snugly with the front U shape. At this point you can either install the PSU brackets on the right hand side using printed T Nuts or use Drop in T-Nuts and install it later. On the rear U shape install 2 corner brackets on the uprights and connect to the front assembly, making sure they butt up snugly to the uprights. The front and back should now be joined together. 
+On the front vertical extrusions, insert 2 Corner Brace Brackets on either side, then insert the 2 300mm Extrusions so they butt up snugly with the front U shape. At this point you can either install the PSU brackets on the right hand side using printed T Nuts or use Drop in T-Nuts and install it later. 
+
+![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160628_161945_HDR.jpg)
+
+On the rear U shape install 2 corner brackets on the uprights and connect to the front assembly, making sure they butt up snugly to the uprights. The front and back should now be joined together. 
+
+![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160426_195229_HDR.jpg)
+![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160426_195709_HDR.jpg)
 
 ### Install Front Top Extrusion
 Take 1 380mm Extrusion and place 2 Corner brackets facing each other on either end so they can me slid into the Front U shape. Slide this into the U so the extrusion is level with the top of the Vertical one. Next take the Left and Right Idlers and install them on each end of the top extrusion so they are on the inside of what will be the build area. To discern left from right the L shape bearing mount should be at the bottom. 
