@@ -42,7 +42,11 @@ Now, take a 380mm extrusion and add the following parts: 2 Corner Brackets, 2 of
 Next, as with the front take the remaining 2 of the 345mm (FB2020 Standard) or 2 of the 445mm (FB2020 +) extrusions and slide the remaining 2 of 4 bottom corner brackets in and tighten. Connect this as at either end as shown in the above image.
 
 ### Join Front and Back
-On the front vertical extrusions, insert 2 Corner Brace Brackets on either side, then insert the 2 300mm Extrusions so they butt up snugly with the front U shape. At this point you can either install the PSU brackets on the right hand side using printed T Nuts or use Drop in T-Nuts and install it later. 
+On the front vertical extrusions, insert 2 Corner Brace Brackets on either side, then insert the 2 300mm Extrusions so they butt up snugly with the front U shape.
+
+![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160630_172329_HDR.jpg)
+
+At this point you can either install the PSU brackets on the right hand side using printed T Nuts or use Drop in T-Nuts and install it later. 
 
 ![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160628_161945_HDR.jpg)
 
@@ -86,7 +90,7 @@ The frame should now be fully assembled. Make sure it is square by measuring all
 ### Extruder & Y Carriage (X Axis)
 Take 2 of the 300mm Smooth rods and slide them into the bearings on the Extruder carriage. Next take the Y Carriages and push them on to the ends of the rods, the left hand side one should have a protruding notch to catch the endstop. Do not push them all the way as this will not leave enough travel for the X Axis.
 
-![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160303_030942.jpg)
+![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160630_172621_HDR.jpg)
 
 ### Y Axis
 Take 1 300mm Smooth Rod and install one of the 2 plain rod carriers on one end. Push the rod through the left hand side and install the Endstop Rod Carrier on the other end. On the rod carriers install 2 _drop in_ T Nuts. Mount this to the underside of the top of the frame. This may be easier by putting the printer on it's side as it can be fiddly to get the drop in T nuts to turn and lock when the printer is the correct way up. Take the final 300mm Smooth rod and on one end install the right idler rod carrier, slide the rod through the right Y carrier and cap with the final rod carrier. Install 2 _drop in_ T Nuts and tighten to the frame. 
