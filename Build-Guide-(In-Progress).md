@@ -51,17 +51,30 @@ On the rear U shape install 2 corner brackets on the uprights and connect to the
 ![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160426_195229_HDR.jpg)
 ![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160426_195709_HDR.jpg)
 
-### Install Front Top Extrusion
-Take 1 380mm Extrusion and place 2 Corner brackets facing each other on either end so they can me slid into the Front U shape. Slide this into the U so the extrusion is level with the top of the Vertical one. Next take the Left and Right Idlers and install them on each end of the top extrusion so they are on the inside of what will be the build area. To discern left from right the L shape bearing mount should be at the bottom. 
-
 ### Assemble the bed
-Take the left and right Z carriers and install the T Nuts into all 4mm holes, next take the 2 235mm Extrusions and insert and tighten them so they will be pointing along what will be the Y Axis. Next, with one of the 147mm extrusions insert the Z nut holder and connect the Z carriers making sure the Nut holder is facing away from the build area. With the final 147mm extrusion install the left and right bed tie brackets with the two holes so they will connect to the Y axis extrusions and on the opposite side, install the 3 point bed bracket. 
+Take the left and right Z carriers and install the T Nuts into all 4mm holes.
+
+![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160520_001602_HDR.jpg)
+
+Take the 2 235mm Extrusions and insert and tighten them so they will be pointing along what will be the Y Axis.
+Next, with one of the 147mm extrusions insert the Z nut holder and connect the Z carriers making sure the Nut holder is facing away from the build area. 
+
+![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160217_090748.jpg)
+
+With the final 147mm extrusion install the left and right bed tie brackets with the two holes so they will connect to the Y axis extrusions and on the opposite side, install the 3 point bed bracket. 
+
+![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160628_162144_HDR.jpg)
+![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160417_213848.jpg)
 
 ### Install the Back Top Extrusion
 Take the 2 12mm diameter Smooth rods and install them into the holders on the lower back extrusion. Next slide the bed assembly over the rods and cap them with the final 2 Z Rod holders. Make sure the Z Rods are flush on both ends. Next take 2 Corner Brackets and install them at the top of the U shape then slide the final 300mm extrusion into place making sure to catch all the T Nuts. This should mirror the front 300mm extrusion in that the bottom of the extrusion should be flush with the top of the vertical ones. Next take your motor brackets and install your motors, making sure the wiring faces to the rear. You can install the pulleys now or later. The Left motor should have the pulley with the thin side facing downward, flush with the end of the spindle, the right should be the opposite with roughly 1mm of spindle showing at the bottom. 
 
+![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160628_162120_HDR.jpg)
+![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160628_162124_HDR.jpg)
+
 ### Install the Top Y axis extrusions
 On the top of the back vertical extrusion install the final 2 corner brace brackets, on the top of the front vertical install the final corner brackets. Slide the 2 340mm extrusions into place making sure the ends are flush with the outside edges of the vertical extrusions.
+
 
 ### Install the Cross braces
 In the corner brace bracket tabs install 4 _drop in_ T Nuts. Take the last 2 380mm (FB2020) or the 2 465mm (FB2020 +) Line the drop in T Nuts up with the extrusion groove and tighten slowly, making sure the T Nuts lock into place. 
@@ -72,6 +85,8 @@ The frame should now be fully assembled. Make sure it is square by measuring all
 
 ### Extruder & Y Carriage (X Axis)
 Take 2 of the 300mm Smooth rods and slide them into the bearings on the Extruder carriage. Next take the Y Carriages and push them on to the ends of the rods, the left hand side one should have a protruding notch to catch the endstop. Do not push them all the way as this will not leave enough travel for the X Axis.
+
+![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160303_030942.jpg)
 
 ### Y Axis
 Take 1 300mm Smooth Rod and install one of the 2 plain rod carriers on one end. Push the rod through the left hand side and install the Endstop Rod Carrier on the other end. On the rod carriers install 2 _drop in_ T Nuts. Mount this to the underside of the top of the frame. This may be easier by putting the printer on it's side as it can be fiddly to get the drop in T nuts to turn and lock when the printer is the correct way up. Take the final 300mm Smooth rod and on one end install the right idler rod carrier, slide the rod through the right Y carrier and cap with the final rod carrier. Install 2 _drop in_ T Nuts and tighten to the frame. 
