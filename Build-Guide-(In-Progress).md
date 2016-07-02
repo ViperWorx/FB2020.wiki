@@ -133,7 +133,7 @@ Install the Y end stop (Makerbot style) on the Rod endstop mount, this bolts wit
 
 Plug in the wiring to the RAMPS as shown below:
 
-**NOTE** When plugging in the Y Endstop, make sure this is plugged in correctly. Note the S, + & - marks on the board. Red wire is +, Black wire is - and the Green (usually) is S.
+**NOTE** When plugging in the Y Endstop, make sure this is plugged in correctly. Note the S, + & - marks on the board. Red wire is +, Black wire is - and the Green (usually) is S. All Stepper wires should be the same way around with the same colour wire to the top. If you find the steppers rotate in the wrong direction, flip the plugs so that wire is at the bottom.
 
 ![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/RAMPS_Wiring.png)
 
