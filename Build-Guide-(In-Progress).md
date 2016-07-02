@@ -133,7 +133,15 @@ Install the Y end stop (Makerbot style) on the Rod endstop mount, this bolts wit
 
 Plug in the wiring to the RAMPS as shown below:
 
-**NOTE** When plugging in the Y Endstop, make sure this is plugged in correctly. Note the S, + & - marks on the board. Red wire is +, Black wire is - and the Green (usually) is S. All Stepper wires should be the same way around with the same colour wire to the top. If you find the steppers rotate in the wrong direction, flip the plugs so that wire is at the bottom.
+**NOTE - IMPORTANT** When plugging in the Y Endstop, make sure this is plugged in correctly. Note the S, + & - marks on the board. Red wire is +, Black wire is - and the Green (usually) is S. If this is not done, you will blow the Arduino.
+
+All Stepper wires should be the same way around with the same colour wire to the top. If you find the steppers rotate in the wrong direction, flip the plugs so that wire is at the bottom. If using Stepper motors from E3D the Black wire should be at the top, facing the extruder and blue should be at the bottom facing the Power supply
 
 ![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/RAMPS_Wiring.png)
 
+Mount the RAMPS box to the frame with _Printed T Nuts_ under the Extruder, making sure there is enough space to get the USB cable in.
+
+Mount the PSU to the frame, with printed or drop in T Nuts if you've not done so yet and connect the small fan from the Hot End and the Fan from the RAMPS box to the PSU along with the 14 AWG wire to connect the RAMPS to the PSU.
+
+(optional)
+Connect the Screen to the RAMPS if you have one. The Cables will only work one way around if you find the screen doesn't work swap the cables around.
