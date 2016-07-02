@@ -88,7 +88,7 @@ The frame should now be fully assembled. Make sure it is square by measuring all
 ## Carriage Assembly.
 
 ### Extruder & Y Carriage (X Axis)
-Take 2 of the 300mm Smooth rods and slide them into the bearings on the Extruder carriage. Next take the Y Carriages and push them on to the ends of the rods, the left hand side one should have a protruding notch to catch the endstop. Do not push them all the way as this will not leave enough travel for the X Axis.
+Take 2 of the 300mm Smooth rods and slide them into the bearings on the Extruder carriage, making sure that the endstop switch is pointing to the left. Next take the Y Carriages and push them on to the ends of the rods, the left hand side one should have a protruding notch to catch the endstop. Do not push them all the way as this will not leave enough travel for the X Axis.
 
 ![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160630_172621_HDR.jpg)
 
@@ -112,3 +112,11 @@ The outside run must have a twist in so the flat side of the belt runs against t
 When installing the belts, pull the Carriage assembly to the front of the printer and secure with a cable tie or bind to the frame with string at both ends of the X Axis, this helps with even tensioning. Loosen off the rear 2 bolts on the motors so they pivot on the bolt that is closest to the front. Install the bottom belt first and tension by rotating the motor back into position and tightening the bolts. It does not need to be highly tensioned, just enough so it is decently tensioned. Repeat this with the top belt making sure tension is as even as possible on the belts.
 
 ## Electronics.
+
+Install the Z Endstop with _drop in_ T Nuts over the left hand Z bed mount as seen in the above images. 
+
+The Extruder assembly can be installed with _Drop in or Printed T Nuts_ on the back right vertical extrusion on the outside, make sure this is slid to the top of the extrusion.
+
+<Image to come>
+
+Install the Hot End to the Carriage, making sure the wires go through the hole in the Carriage and the mount on the layer fan is pointing towards the front of the printer. **DO NOT** leave the wiring on the outside as this will crush the wires and cause issues when printing on the right hand side of the bed.
