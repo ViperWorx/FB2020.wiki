@@ -88,8 +88,8 @@ On the top of the back vertical extrusion install the final 2 corner brace brack
 ### Install the Cross braces
 In the corner brace bracket tabs install 4 _drop in_ T Nuts. Take the last 2 380mm (FB2020) or the 2 465mm (FB2020 +) Line the drop in T Nuts up with the extrusion groove and tighten slowly, making sure the T Nuts lock into place. 
 
-### Install the Leadscrew
-Drop in
+### Install the Z Motor & Lead Screw
+Install the motor to the Z Motor mount with the wires facing toward the right. Drop in the lead screw from the top through the nut and tighten into the coupler.
 
 The frame should now be fully assembled. Make sure it is square by measuring all diagonals, they should all be equal.
 
@@ -130,6 +130,8 @@ _Image to come_
 Install the Hot End to the Carriage, making sure the wires go through the hole in the Carriage and the mount on the layer fan is pointing towards the front of the printer. **DO NOT** leave the wiring on the outside as this will crush the wires and cause issues when printing on the right hand side of the bed. Plug in / Solder the wire for the X Endstop in the NO (Normally open) position
 
 Install the Y end stop (Makerbot style) on the Rod endstop mount, this bolts with 2 M3 x 16mm bolts with the head underneath and the nuts on the top.
+
+Install the bed with the soldered wiring points to the front of the Printer and the wires pointing to the back over the rear 147mm Bed Extrusion. Insert the 40mm M3 machine screws through the hole in the bed, then add the spring on the bottom and place through the mounting holes on the bed assembly. Tighten down half way with the M3 thumb nuts.
 
 Plug in the wiring to the RAMPS as shown below:
 
