@@ -121,18 +121,24 @@ When installing the belts, pull the Carriage assembly to the front of the printe
 
 ## Electronics.
 
+### Z Endstop
 Install the Z Endstop with _drop in_ T Nuts over the left hand Z bed mount as seen in the above images. 
 
+### Extruder Assembly
 The Extruder assembly can be installed with _Drop in or Printed T Nuts_ on the back right vertical extrusion on the outside, make sure this is slid to the top of the extrusion.
 
 _Image to come_
 
+### Hot End
 Install the Hot End to the Carriage, making sure the wires go through the hole in the Carriage and the mount on the layer fan is pointing towards the front of the printer. **DO NOT** leave the wiring on the outside as this will crush the wires and cause issues when printing on the right hand side of the bed. Plug in / Solder the wire for the X Endstop in the NO (Normally open) position
 
+### Y Endstop
 Install the Y end stop (Makerbot style) on the Rod endstop mount, this bolts with 2 M3 x 16mm bolts with the head underneath and the nuts on the top.
 
+### Heated Bed
 Install the bed with the soldered wiring points to the front of the Printer and the wires pointing to the back over the rear 147mm Bed Extrusion. Insert the 40mm M3 machine screws through the hole in the bed, then add the spring on the bottom and place through the mounting holes on the bed assembly. Tighten down half way with the M3 thumb nuts.
 
+### Connect the wires to the RAMPS
 Plug in the wiring to the RAMPS as shown below:
 
 **NOTE - IMPORTANT** When plugging in the Y Endstop, make sure this is plugged in correctly. Note the S, + & - marks on the board. Red wire is +, Black wire is - and the Green (usually) is S. If this is not done, you will blow the Arduino.
