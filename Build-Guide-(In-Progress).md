@@ -61,7 +61,12 @@ Take the left and right Z carriers and install the T Nuts into all 4mm holes.
 ![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160520_001602_HDR.jpg)
 
 Take the 2 235mm Extrusions and insert and tighten them so they will be pointing along what will be the Y Axis.
-Next, with one of the 147mm extrusions insert the Z nut holder and connect the Z carriers making sure the Nut holder is facing away from the build area. 
+Next, with one of the 147mm extrusions insert the Z nut holder with the flat face facing upwards, *this is important, you will lose Z height if the Nut holder is installed incorrectly*. 
+
+
+![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/Z_1.jpg)
+
+Connect the Z carriers making sure the Nut holder is facing away from the build area. 
 
 ![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/20160217_090748.jpg)
 
@@ -82,6 +87,9 @@ On the top of the back vertical extrusion install the final 2 corner brace brack
 
 ### Install the Cross braces
 In the corner brace bracket tabs install 4 _drop in_ T Nuts. Take the last 2 380mm (FB2020) or the 2 465mm (FB2020 +) Line the drop in T Nuts up with the extrusion groove and tighten slowly, making sure the T Nuts lock into place. 
+
+### Install the Leadscrew
+Drop in
 
 The frame should now be fully assembled. Make sure it is square by measuring all diagonals, they should all be equal.
 
@@ -117,6 +125,15 @@ Install the Z Endstop with _drop in_ T Nuts over the left hand Z bed mount as se
 
 The Extruder assembly can be installed with _Drop in or Printed T Nuts_ on the back right vertical extrusion on the outside, make sure this is slid to the top of the extrusion.
 
-<Image to come>
+_Image to come_
 
-Install the Hot End to the Carriage, making sure the wires go through the hole in the Carriage and the mount on the layer fan is pointing towards the front of the printer. **DO NOT** leave the wiring on the outside as this will crush the wires and cause issues when printing on the right hand side of the bed.
+Install the Hot End to the Carriage, making sure the wires go through the hole in the Carriage and the mount on the layer fan is pointing towards the front of the printer. **DO NOT** leave the wiring on the outside as this will crush the wires and cause issues when printing on the right hand side of the bed. Plug in / Solder the wire for the X Endstop in the NO (Normally open) position
+
+Install the Y end stop (Makerbot style) on the Rod endstop mount, this bolts with 2 M3 x 16mm bolts with the head underneath and the nuts on the top.
+
+Plug in the wiring to the RAMPS as shown below:
+
+**NOTE** When plugging in the Y Endstop, make sure this is plugged in correctly. Note the S, + & - marks on the board. Red wire is +, Black wire is - and the Green (usually) is S.
+
+![](https://raw.githubusercontent.com/AxMod3DPrint/FB2020/master/Build%20Guide/Images/RAMPS_Wiring.png)
+
