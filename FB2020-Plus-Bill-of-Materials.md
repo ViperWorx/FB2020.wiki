@@ -35,7 +35,7 @@
 ####Hardware
 * 1m x 4mm OD PTFE Tubing
 * 1x 6mm Pnumatic Coupler
-* 1x 250mm long 8mm Leadscrew and Nut
+* 1x 300mm long 8mm Leadscrew and Nut
 * 4x 300mm 8mm Smooth Rod
 * 2x 400mm 12mm Smooth Rod
 * 1x100mm M8 Rod & 4x M8 Nuts - Spool holder
