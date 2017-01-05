@@ -35,7 +35,8 @@
 * 1m x 4mm OD PTFE Tubing
 * 1x 6mm Pnumatic Coupler
 * 1x 250mm long 8mm Leadscrew and Nut
-* 4x 300mm 8mm Smooth Rod
+* 2x 300mm 8mm Smooth Rod
+* 2x 340mm 8mm Smooth Rod
 * 2x 300mm 12mm Smooth Rod
 * 1x100mm M8 Rod & 4x M8 Nuts - Spool holder
 * ~150 x M4x8mm Bolts - (Flanged Button Head preferred - like [these](http://www.boltbase.co.uk/socket-screws/socket-flanged-button-head/m4-flanged-button.html))
