@@ -15,9 +15,8 @@ With the 32 bit upgrade, replacing the Arduino Mega for a Re-Arm 32 Bit controll
 
 Running the E3D v6 and the Drakon Geared Extruder, it’s smooth printing. The FB2020 is capable of layer heights of 60 Microns up to 500 Microns and can print pretty much any filament you can throw at it. Adding a sheet of Printbite with the Basic bed upgrade allows for a low maintenance bed with great adhesion. The Full bed upgrade uses the same Printbite sheet on top of a laser cut 6061 5mm thick Aluminium bed heated by a SSR switched Mains heater. This speeds heat up times and allows bed temperatures of up to 130°c.  Upgrading the Drakon Extruder to a SLS version gives even more piece of mind for smooth running.
 
-####NOTE: 
+### NOTE: 
 All bolt, rod and hot end holes on the STLS for the Carriage and Carriers have a 0.4mm tolerance. If you need less or more, grab the SCAD files. There is a setting in there to change it.
-
 
 https://youtu.be/WNDfNemOfFM - Gayer-Anderson Cat in Whiter Generic PLA at 80mm/s at 0.1mm layer height.
 
@@ -28,7 +27,7 @@ https://youtu.be/bmPf83OeyGA - Printing the Rigid coupler in ColorFabb NGEN at 8
 https://youtu.be/XaOWR-UzrOI-  2nd Print - #3DBenchy Timelapse.
 
 
-####Additional sources:
+### Additional sources:
 
 FuseBox CoreXY 3D Printer by AlexY - http://www.thingiverse.com/thing:1047193
 
